@@ -1,2 +1,2 @@
 # CNAME
-bytethyme.com
+http://bytethyme.com
